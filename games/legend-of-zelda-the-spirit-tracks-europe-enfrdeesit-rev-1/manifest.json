@@ -1,0 +1,50 @@
+{
+  "name": "Legend of Zelda The - Spirit Tracks (Europe) (EnFrDeEsIt) (Rev 1)",
+  "system": "nds",
+  "file": "legend-of-zelda-the-spirit-tracks-europe-enfrdeesit-rev-1.zip",
+  "size": 75161609,
+  "md5": "690fb19fe7a5b1742ecd588671e1e923",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "legend-of-zelda-the-spirit-tracks-europe-enfrdeesit-rev-1.zip.part000",
+      "size": 10485760,
+      "md5": "6dd1ebbe06df1ba97dac370474c3ccbf"
+    },
+    {
+      "name": "legend-of-zelda-the-spirit-tracks-europe-enfrdeesit-rev-1.zip.part001",
+      "size": 10485760,
+      "md5": "b96becc4bb118dc39016306a61ab4c6b"
+    },
+    {
+      "name": "legend-of-zelda-the-spirit-tracks-europe-enfrdeesit-rev-1.zip.part002",
+      "size": 10485760,
+      "md5": "c1ff326630961f365eeb6fc6f5f11605"
+    },
+    {
+      "name": "legend-of-zelda-the-spirit-tracks-europe-enfrdeesit-rev-1.zip.part003",
+      "size": 10485760,
+      "md5": "4f022e2ea509e5348549a4b116850ffc"
+    },
+    {
+      "name": "legend-of-zelda-the-spirit-tracks-europe-enfrdeesit-rev-1.zip.part004",
+      "size": 10485760,
+      "md5": "6703253a7f9db6a2f27bcd696dca31b3"
+    },
+    {
+      "name": "legend-of-zelda-the-spirit-tracks-europe-enfrdeesit-rev-1.zip.part005",
+      "size": 10485760,
+      "md5": "c52f5a047514ab09d073674b9f1315b9"
+    },
+    {
+      "name": "legend-of-zelda-the-spirit-tracks-europe-enfrdeesit-rev-1.zip.part006",
+      "size": 10485760,
+      "md5": "a7575e58694ff2059ae8e6f4dadd9c6e"
+    },
+    {
+      "name": "legend-of-zelda-the-spirit-tracks-europe-enfrdeesit-rev-1.zip.part007",
+      "size": 1761289,
+      "md5": "4a190f23bd578d6bb3a38adc108f17a0"
+    }
+  ]
+}

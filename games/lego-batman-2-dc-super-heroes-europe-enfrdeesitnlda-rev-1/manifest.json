@@ -1,0 +1,60 @@
+{
+  "name": "LEGO Batman 2 - DC Super Heroes (Europe) (EnFrDeEsItNlDa) (Rev 1)",
+  "system": "nds",
+  "file": "lego-batman-2-dc-super-heroes-europe-enfrdeesitnlda-rev-1.zip",
+  "size": 102441075,
+  "md5": "4e3069a53b659804d27dc759ad8afb7c",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "lego-batman-2-dc-super-heroes-europe-enfrdeesitnlda-rev-1.zip.part000",
+      "size": 10485760,
+      "md5": "d9bbe417810b0a92087fab784dd2e071"
+    },
+    {
+      "name": "lego-batman-2-dc-super-heroes-europe-enfrdeesitnlda-rev-1.zip.part001",
+      "size": 10485760,
+      "md5": "0279c6b46a8f9ba9c022aeb67825024b"
+    },
+    {
+      "name": "lego-batman-2-dc-super-heroes-europe-enfrdeesitnlda-rev-1.zip.part002",
+      "size": 10485760,
+      "md5": "5dbd0c41368e6f64cb648bcd6621fc4d"
+    },
+    {
+      "name": "lego-batman-2-dc-super-heroes-europe-enfrdeesitnlda-rev-1.zip.part003",
+      "size": 10485760,
+      "md5": "ba431f2459b16b455351ed6ba9b20aff"
+    },
+    {
+      "name": "lego-batman-2-dc-super-heroes-europe-enfrdeesitnlda-rev-1.zip.part004",
+      "size": 10485760,
+      "md5": "d834ec340e6896795e1cbab1c72e5e9b"
+    },
+    {
+      "name": "lego-batman-2-dc-super-heroes-europe-enfrdeesitnlda-rev-1.zip.part005",
+      "size": 10485760,
+      "md5": "343228e8cc3150e433d6fd321202913e"
+    },
+    {
+      "name": "lego-batman-2-dc-super-heroes-europe-enfrdeesitnlda-rev-1.zip.part006",
+      "size": 10485760,
+      "md5": "6be125947212446904a87e9d6faffa5c"
+    },
+    {
+      "name": "lego-batman-2-dc-super-heroes-europe-enfrdeesitnlda-rev-1.zip.part007",
+      "size": 10485760,
+      "md5": "4910ab9000817f2e6ab0fd11cab4558e"
+    },
+    {
+      "name": "lego-batman-2-dc-super-heroes-europe-enfrdeesitnlda-rev-1.zip.part008",
+      "size": 10485760,
+      "md5": "5b7e5d59cf26af3810fdf187632c868f"
+    },
+    {
+      "name": "lego-batman-2-dc-super-heroes-europe-enfrdeesitnlda-rev-1.zip.part009",
+      "size": 8069235,
+      "md5": "eef108502a6d25f010dc3e767591d10e"
+    }
+  ]
+}

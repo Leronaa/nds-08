@@ -1,0 +1,70 @@
+{
+  "name": "LEGO Harry Potter - Years 1-4 (Europe) (EnFrDeEsItDa)",
+  "system": "nds",
+  "file": "lego-harry-potter-years-1-4-europe-enfrdeesitda.zip",
+  "size": 121577794,
+  "md5": "a1a96df30b3d998d51f1fc127a1b6f95",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "lego-harry-potter-years-1-4-europe-enfrdeesitda.zip.part000",
+      "size": 10485760,
+      "md5": "6f09a931ebdee4787a0245cf34a241ab"
+    },
+    {
+      "name": "lego-harry-potter-years-1-4-europe-enfrdeesitda.zip.part001",
+      "size": 10485760,
+      "md5": "af831147d511e02567b6decdba6e1339"
+    },
+    {
+      "name": "lego-harry-potter-years-1-4-europe-enfrdeesitda.zip.part002",
+      "size": 10485760,
+      "md5": "236105726478dece83e2b0f7e1355034"
+    },
+    {
+      "name": "lego-harry-potter-years-1-4-europe-enfrdeesitda.zip.part003",
+      "size": 10485760,
+      "md5": "100ade6d45b5abf472ad7cef0bdbf81d"
+    },
+    {
+      "name": "lego-harry-potter-years-1-4-europe-enfrdeesitda.zip.part004",
+      "size": 10485760,
+      "md5": "29dbf7a97e40f354bc54999bb2c20604"
+    },
+    {
+      "name": "lego-harry-potter-years-1-4-europe-enfrdeesitda.zip.part005",
+      "size": 10485760,
+      "md5": "f263458f079f6f8cd0c1a8fdba72ffbc"
+    },
+    {
+      "name": "lego-harry-potter-years-1-4-europe-enfrdeesitda.zip.part006",
+      "size": 10485760,
+      "md5": "116e4647ecee423193416a43d2f07478"
+    },
+    {
+      "name": "lego-harry-potter-years-1-4-europe-enfrdeesitda.zip.part007",
+      "size": 10485760,
+      "md5": "2654847a42f37df40b4f727e420a731e"
+    },
+    {
+      "name": "lego-harry-potter-years-1-4-europe-enfrdeesitda.zip.part008",
+      "size": 10485760,
+      "md5": "aea44539b11c8c2a84120e1e1eb7eacd"
+    },
+    {
+      "name": "lego-harry-potter-years-1-4-europe-enfrdeesitda.zip.part009",
+      "size": 10485760,
+      "md5": "99530fcffc9cebe58886d63e8491ace5"
+    },
+    {
+      "name": "lego-harry-potter-years-1-4-europe-enfrdeesitda.zip.part010",
+      "size": 10485760,
+      "md5": "38d5bf045611bfd9044d3f649969b561"
+    },
+    {
+      "name": "lego-harry-potter-years-1-4-europe-enfrdeesitda.zip.part011",
+      "size": 6234434,
+      "md5": "ad9ee2b5ebbcd0dd93af1f15f779381a"
+    }
+  ]
+}
